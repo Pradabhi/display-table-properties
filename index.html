@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display parameters in table</title>
+    <style>
+        body{
+            background-color: moccasin;
+        }
+        table, th, td {
+            border: 2px solid  brown;
+            border-collapse: collapse;
+            padding: 10px;
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+        /* Adding a Scroll Bar */
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        
+        th{
+            color: brown;
+        }
+        tr:nth-child(even) {background-color: #aaa7a7;}
+        tr:hover {background-color: #ddd;}
+        h1{
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+            color: brown;
+        }
+        .setting{
+            padding: 10px;
+            margin: 10pxs;
+            color: brown;
+        }
+        hr{
+            border-top: 2px solid brown;
+        }
+    </style>
+</head>
+<body>
+    <h1>The Display Property Values</h1>
+    <hr>
+    <table style="width: 90%; margin: 10px;">
+        <table-caption class="setting"><b>The <em>display</em> property has many values</b></table-caption>
+        <tr>
+            <th>Value</th>
+           
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>inline</td>
+            <td>Displays an element as a block Element</td>
+        </tr>
+        <tr>
+            <td>block</td>
+            <td>Displays an element as a block element</td>
+        </tr>
+        <tr>
+            <td>contents</td>
+            <td>Makes the container disappear, making the child elements children of the element the next level up in the DOM</td>
+        </tr>
+        <tr>
+            <td>flex</td>
+            <td>Displays an element as a block-level flex container</td>
+        </tr>
+        <tr>
+            <td>grid</td>
+            <td>Displays an element as a block-level grid container</td>
+        </tr>
+        <tr>
+            <td>inline-block</td>
+            <td>Displays an element as an inline-level block container. 
+                The element itself is formatted as an inline element, 
+                but you can apply height and width values</td>
+        </tr>
+        <tr>
+            <td>inline-flex</td>
+            <td>Displays an element as an inline-level flex container</td>
+        </tr>
+        <tr>
+            <td>inline-grid</td>
+            <td>Displays an element as an inline-level grid container</td>
+        </tr>
+        <tr>
+            <td>inline-table</td>
+            <td>The element is displayed as an inline-level table</td>
+        </tr>
+        <tr>
+            <td>list-item</td>
+            <td>Let the element behave like a "li" element</td>
+        </tr>
+        <tr>
+            <td>run-in</td>
+            <td>Displays an element as either block or inline, depending on context</td>
+        </tr>
+        <tr>
+            <td>table</td>
+            <td>Let the element behave like a "table" element</td>
+        </tr>
+        <tr>
+            <td>table-caption</td>
+            <td>Let the element behave like a "caption" element</td>
+        </tr>
+        <tr>
+            <td>table-column-group</td>
+            <td>Let the element behave like a "colgroup" element</td>
+        </tr>
+        <tr>
+            <td>table-header-group</td>
+            <td>Let the element behave like a "thead" element</td>
+        </tr>
+        <tr>
+            <td>table-footer-group</td>
+            <td>Let the element behave like a "tfoot" element</td>
+        </tr>
+        <tr>
+            <td>table-row-group</td>
+            <td>Let the element behave like a "tbody" element</td>
+        </tr>
+        <tr>
+            <td>table-cell</td>
+            <td>Let the element behave like a "td" element</td>
+        </tr>
+        <tr>
+            <td>table-column</td>
+            <td>Let the element behave like a "col" element</td>
+        </tr>
+        <tr>
+            <td>table-row</td>
+            <td>Let the element behave like a "tr" element</td>
+        </tr>
+        <tr>
+            <td>none</td>
+            <td>The element is completely removed</td>
+        </tr>
+        <tr>
+            <td>initial</td>
+            <td>Sets this property to its default value</td>
+        </tr>
+        <tr>
+            <td>inherit</td>
+            <td>Inherits this property from its parent element</td>
+        </tr>
+
+    </table>
+</body>
+</html>
